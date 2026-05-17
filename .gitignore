@@ -1,0 +1,30 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 数据集和辅助加载脚本（dataset/mnist.py 来自斋藤书原版 MIT 代码，不在本仓库重新分发）
+# 运行前请从 https://github.com/oreilly-japan/deep-learning-from-scratch 下载 dataset/ 目录到此处
+dataset/
+
+# 第三方代码（这是别人的仓库，不是你写的）
+pytorch-examples/
+
+# 编辑器 / IDE / 工具配置
+.vscode/
+.idea/
+.spec-workflow/
+*.swp
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 虚拟环境（如果你后续在这目录建了 venv）
+venv/
+.venv/
+env/
